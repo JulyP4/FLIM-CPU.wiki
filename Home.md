@@ -1,10 +1,10 @@
-# FLIM_CPU User Guide
+# FLIM-CPU User Guide
 
-This single-page manual summarizes the FLIM_CPU project background, installation paths, primary workflows, and the algorithms that are already implemented in the current codebase.
+This single-page manual summarizes the FLIM-CPU project background, installation paths, primary workflows, and the algorithms that are already implemented in the current codebase.
 
 ## Project Background
 
-Fluorescence Lifetime Imaging Microscopy (FLIM) resolves micro-environments by measuring how long fluorophores remain in the excited state before returning to the ground state. Commercial FLIM workstations often ship with closed-source or GPU-only software, which limits transparency and extensibility. FLIM_CPU provides a fully CPU-based, open-source toolchain so that researchers can reproduce lifetime analysis, batch processing, and visualization on commodity hardware while keeping fine-grained control of the algorithms.
+Fluorescence Lifetime Imaging Microscopy (FLIM) resolves micro-environments by measuring how long fluorophores remain in the excited state before returning to the ground state. Commercial FLIM workstations often ship with closed-source or GPU-only software, which limits transparency and extensibility. FLIM-CPU provides a fully CPU-based, open-source toolchain so that researchers can reproduce lifetime analysis, batch processing, and visualization on commodity hardware while keeping fine-grained control of the algorithms.
 
 The project originated from multichannel time-correlated single-photon counting (TCSPC) experiments and focuses on:
 
