@@ -15,7 +15,7 @@ The project originated from multichannel time-correlated single-photon counting 
 ## Software Overview
 
 - **Runtime options**:
- Download the packaged executable from [GitHub Releases](https://github.com/JulyP4/FLIM_CPU/releases) and run it directly (recommended for most users).
+ Download the packaged executable from [GitHub Releases](https://github.com/JulyP4/FLIM-CPU/releases) and run it directly (recommended for most users).
 - **Distribution**: Release builds bundle Python and dependencies.
 
 ## Quick Tour (pair with screenshots)
